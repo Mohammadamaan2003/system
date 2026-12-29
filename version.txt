@@ -1,4 +1,4 @@
-versionCode=14
-versionName=3.1
-apkUrl=https://raw.githubusercontent.com/Mohammadamaan2003/system/main/system-v3.1.apk.b64
-notes=Direct update on, game UI path, Dungeon SQL portions, PL/SQL 50% gate, Fajr wake
+versionCode=15
+versionName=3.2
+apkUrl=https://raw.githubusercontent.com/Mohammadamaan2003/system/main/system-v3.2.apk.b64
+notes=Status profile+daily+current, All tasks, light main dumbbell side, Namaz waqt+jamaat popup, kam text
