@@ -1,4 +1,4 @@
-versionCode=16
-versionName=3.3
-apkUrl=https://raw.githubusercontent.com/Mohammadamaan2003/system/main/system-v3.3.apk.b64
-notes=Profile photo picker, photo sirf phone me local
+versionCode=17
+versionName=3.4
+apkUrl=https://raw.githubusercontent.com/Mohammadamaan2003/system/main/system-v3.4.apk.b64
+notes=Dark mockup look, bada profile photo, kam text
