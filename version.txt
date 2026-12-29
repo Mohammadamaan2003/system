@@ -1,4 +1,4 @@
-versionCode=17
-versionName=3.4
-apkUrl=https://raw.githubusercontent.com/Mohammadamaan2003/system/main/system-v3.4.apk.b64
-notes=Dark mockup look, bada profile photo, kam text
+versionCode=18
+versionName=3.5
+apkUrl=https://raw.githubusercontent.com/Mohammadamaan2003/system/main/system-v3.5.apk.b64
+notes=Update popup fix, penalty popup, manual task, auto stats
