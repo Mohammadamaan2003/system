@@ -1,4 +1,4 @@
-versionCode=18
-versionName=3.5
-apkUrl=https://raw.githubusercontent.com/Mohammadamaan2003/system/main/system-v3.5.apk.b64
-notes=Update popup fix, penalty popup, manual task, auto stats
+versionCode=19
+versionName=3.6
+apkUrl=https://raw.githubusercontent.com/Mohammadamaan2003/system/main/system-v3.6.apk.b64
+notes=Responsive fit any screen, dark mockup look, penalty popup, manual task, auto stats
