@@ -1,4 +1,4 @@
-versionCode=19
-versionName=3.6
-apkUrl=https://raw.githubusercontent.com/Mohammadamaan2003/system/main/system-v3.6.apk.b64
-notes=Responsive fit any screen, dark mockup look, penalty popup, manual task, auto stats
+versionCode=20
+versionName=3.7
+apkUrl=https://raw.githubusercontent.com/Mohammadamaan2003/system/main/system-v3.7.apk.b64
+notes=Growth tab meal workout, responsive full screen, stats per exercise, transparent Namaz popup
